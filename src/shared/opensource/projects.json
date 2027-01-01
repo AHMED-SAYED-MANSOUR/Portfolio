@@ -5,7 +5,7 @@
       "name": "Barber Booking Platform",
       "createdAt": "2026-12-23T00:00:00Z",
       "url": "https://github.com/AHMED-SAYED-MANSOUR/barber-shop-platform",
-      "description": "Full-stack booking platform for a barber shop: React 18 + TypeScript customer site on a Node/Express/Prisma API over PostgreSQL, with JWT auth and rotating refresh tokens, business hours and exceptions, an availability engine, bookings with cancel and reschedule, and Vitest/Supertest tests against a real database.",
+      "description": "React + TypeScript booking site on a Node/Express/Prisma API with PostgreSQL: JWT auth, availability engine, cancel and reschedule.",
       "isFork": false,
       "languages": [
         {
@@ -35,7 +35,7 @@
       "name": "Venue Booking API",
       "createdAt": "2026-12-22T00:00:00Z",
       "url": "https://github.com/AHMED-SAYED-MANSOUR/venue-booking-api",
-      "description": "Node.js, TypeScript, Express and PostgreSQL REST API for booking event venues: per-day availability, bookings that cannot double-book (the overlap check runs under a row lock), timezone-safe pricing, cancellation and one uniform error contract, tested against a real PostgreSQL engine.",
+      "description": "Node.js, TypeScript and PostgreSQL REST API for event venues: per-day availability, no double bookings, pricing and cancellation.",
       "isFork": false,
       "languages": [
         {
@@ -65,7 +65,7 @@
       "name": "PGPara Gateway",
       "createdAt": "2024-08-08T00:00:00Z",
       "url": "https://github.com/AHMED-SAYED-MANSOUR/Pgpara-PaymentGetway",
-      "description": "Laravel payment-gateway application: storefront, cart, hosted checkout, HMAC-signed provider callbacks and Stripe webhooks, idempotent settlement, and an admin dashboard of orders and payments, covered by 20 PHPUnit tests.",
+      "description": "Laravel payment gateway: hosted checkout, signed provider callbacks, Stripe webhooks, idempotent settlement and an admin dashboard.",
       "isFork": false,
       "languages": [
         {

@@ -91,37 +91,11 @@
       ]
     },
     {
-      "id": "physiotherapy",
-      "name": "Physiotherapy Clinic Suite",
-      "createdAt": "2024-03-01T00:00:00Z",
-      "url": "https://github.com/hady-asaker/EhgzEstshara",
-      "description": "Clinic management system covering appointments, offers, storefront items, and analytics dashboards built with Laravel and modular JS widgets.",
-      "isFork": false,
-      "languages": [
-        {
-          "name": "Laravel",
-          "iconifyClass": "simple-icons:laravel"
-        },
-        {
-          "name": "JavaScript",
-          "iconifyClass": "logos-javascript"
-        },
-        {
-          "name": "CSS3",
-          "iconifyClass": "logos-css-3"
-        },
-        {
-          "name": "SQL",
-          "iconifyClass": "simple-icons:mysql"
-        }
-      ]
-    },
-    {
-      "id": "ecommerce-platform",
-      "name": "Online E-Commerce Platform",
-      "createdAt": "2023-05-01T00:00:00Z",
-      "url": "https://github.com/AHMED-SAYED-MANSOUR",
-      "description": "React & Node.js store with category filters, price ranges, cart management, mock payments, and an admin console for product and fulfillment ops.",
+      "id": "galtma-storefront",
+      "name": "Galtma E-Commerce Storefront",
+      "createdAt": "2024-03-04T00:00:00Z",
+      "url": "https://github.com/AHMED-SAYED-MANSOUR/Galtma_Ecommerce_site",
+      "description": "React 18 storefront with product browsing, categories, a product page and a carousel, built with Bootstrap and Sass.",
       "isFork": false,
       "languages": [
         {
@@ -129,16 +103,16 @@
           "iconifyClass": "simple-icons:react"
         },
         {
-          "name": "Node.js",
-          "iconifyClass": "simple-icons:nodedotjs"
-        },
-        {
           "name": "JavaScript",
-          "iconifyClass": "logos-javascript"
+          "iconifyClass": "simple-icons:javascript"
         },
         {
-          "name": "SQL",
-          "iconifyClass": "simple-icons:mysql"
+          "name": "Bootstrap",
+          "iconifyClass": "simple-icons:bootstrap"
+        },
+        {
+          "name": "Sass",
+          "iconifyClass": "simple-icons:sass"
         }
       ]
     },

@@ -24,7 +24,7 @@ const greeting = {
   nickname: "Software Engineer & FullStack Developer",
   subTitle:
     "Results-driven Software Engineer and Computer & Artificial Intelligence graduate, passionate about problem-solving, software design, and full-stack web development. Experienced in building scalable applications, integrating APIs, and implementing modern design principles with clean, efficient, and maintainable code.",
-  resumeLink: "https://raw.githubusercontent.com/AHMED-SAYED-MANSOUR/AHMED-SAYED-MANSOUR/main/CV.pdf",
+  resumeLink: "https://github.com/AHMED-SAYED-MANSOUR/AHMED-SAYED-MANSOUR/blob/main/CV.pdf",
   portfolio_repository: "https://github.com/AHMED-SAYED-MANSOUR",
   githubProfile: "https://github.com/AHMED-SAYED-MANSOUR",
 };

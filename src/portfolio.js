@@ -348,7 +348,7 @@ const experience = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "A curated collection of payment gateways, library systems, commerce platforms, and clinic suites that emphasize scalability, clean architecture, and delightful UX.",
+    "Selected full-stack work: two booking platforms, a Laravel payment gateway, a React storefront and a C# library system, built with React, TypeScript, Node, PostgreSQL, PHP and Laravel.",
   avatar_image_path: "projects_image.svg",
 };
 
